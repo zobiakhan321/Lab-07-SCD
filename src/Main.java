@@ -5,6 +5,7 @@ public class Main {
 
         System.out.println("Welcome to Lab 07!");
         System.out.println("Learning GitHub Integration");
+        System.out.println("Version Control is Working!");
 
     }
 }
